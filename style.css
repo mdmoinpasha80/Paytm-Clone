@@ -1,8 +1,13 @@
-
+body{
+        padding: 0px 60px;
+        font-family: 'Inter', 'Poppins', sans-serif;  
+    font-weight: 600;      
+    font-size: 15px;   
+}
 nav{
     display: flex;
     justify-content: space-between;
-    padding: 0px 60px;
+    /* padding: 0px 60px; */
     font-family: 'Inter', 'Poppins', sans-serif;  
     font-weight: 600;      
     font-size: 15px;        
@@ -62,6 +67,7 @@ nav>ol{
     left: -30px;
     justify-content: center; 
     border-radius: 25px;  
+    margin-bottom: 15px;
 }
 .links:hover>.sub-links{
     display: block;
@@ -79,4 +85,13 @@ nav>ol{
 }
 .textali{
     margin-left: 35px;
+margin-bottom: 15px;
+}
+.mkd{
+    size: -50%;
+}
+.flex-line{
+    display: flex;
+    padding: 0px 60px;
+
 }
