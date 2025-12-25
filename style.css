@@ -88,7 +88,7 @@ nav>ol{
 margin-bottom: 15px;
 }
 .mkd{
-    size: -50%;
+    text-size-adjust: 5px;
 }
 .flex-line{
     display: flex;
